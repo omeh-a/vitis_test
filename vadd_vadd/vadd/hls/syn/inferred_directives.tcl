@@ -1,0 +1,4 @@
+# Inferred from syn.compile.pipeline_loops=64
+set_directive_pipeline write_result/mem_wr
+set_directive_pipeline compute_add/execute
+set_directive_pipeline read_input/mem_rd

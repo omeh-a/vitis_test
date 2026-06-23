@@ -1,0 +1,99 @@
+Tue Jun  9 14:34:17 2026: Running xcd server. This server was built by gradle.
+Tue Jun  9 14:34:17 2026: Server was asked to start on port: '42895'
+Tue Jun  9 14:34:17 2026: Server is using token UUID: '6560d827-d88a-4506-a330-5b79017ce7c2'
+Tue Jun  9 14:34:17 2026: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+Tue Jun  9 14:34:17 2026: Attempting to start server on port '42895'
+Tue Jun  9 14:34:17 2026: XCD main fifo: created main fifo '/tmp/xcdmain6560d827-d88a-4506-a330-5b79017ce7c2', fd read = 13
+Tue Jun  9 14:34:17 2026: Running Dispatch Server
+Tue Jun  9 14:34:17 2026: Version 2.2.0
+Tue Jun  9 14:34:18 2026: Dispatch Server: Accepted socket connection from client
+Tue Jun  9 14:34:18 2026: Starting Socket connection
+Tue Jun  9 14:34:18 2026: EXCHANGE_TOKEN received, server token: 6560d827-d88a-4506-a330-5b79017ce7c2, passed token: 6560d827-d88a-4506-a330-5b79017ce7c2
+Tue Jun  9 14:34:19 2026: DISPATCH_HANDLER: Adding handler from function makeHandler in library libxv_system_diagram
+Tue Jun  9 14:34:19 2026: SESSION_MGR: creating session with session uuid: '301bee70-c2aa-4444-9eba-46b762ed7ed8' and name 'v++_compile_vadd'
+Tue Jun  9 14:34:19 2026: KERNEL_SVC: creating session with uuid: '301bee70-c2aa-4444-9eba-46b762ed7ed8' and name 'v++_compile_vadd'
+Tue Jun  9 14:34:19 2026: GUIDANCE_SMGR: creating guidance session with uuid: '301bee70-c2aa-4444-9eba-46b762ed7ed8' and name 'v++_compile_vadd'
+Tue Jun  9 14:34:19 2026: SYSTEM_DIAGRAM: creating session with uuid: '301bee70-c2aa-4444-9eba-46b762ed7ed8' and name 'v++_compile_vadd'
+Tue Jun  9 14:34:21 2026: Dispatch Server: Accepted socket connection from client
+Tue Jun  9 14:34:21 2026: Starting Socket connection
+Tue Jun  9 14:34:40 2026: SESSION_MGR: closing session for UUID '301bee70-c2aa-4444-9eba-46b762ed7ed8' with name 'v++_compile_vadd'
+Tue Jun  9 14:34:40 2026: KERNEL_SVC: closing session for UUID '301bee70-c2aa-4444-9eba-46b762ed7ed8' with name 'v++_compile_vadd'
+Tue Jun  9 14:34:40 2026: GUIDANCE_SMGR: closing session for UUID '301bee70-c2aa-4444-9eba-46b762ed7ed8' with name 'v++_compile_vadd'
+Tue Jun  9 14:34:40 2026: SYSTEM_DIAGRAM: closing session for UUID '301bee70-c2aa-4444-9eba-46b762ed7ed8' with name 'v++_compile_vadd'
+Tue Jun  9 14:34:40 2026: STOP_SERVER received, server token: 6560d827-d88a-4506-a330-5b79017ce7c2, passed token: 6560d827-d88a-4506-a330-5b79017ce7c2
+Tue Jun  9 14:34:40 2026: Socket received request to stop server.
+Tue Jun  9 14:34:40 2026: Dispatch Server: do_await_stop
+Tue Jun  9 14:34:40 2026: Dispatch Server: stopping mainFifo_
+Tue Jun  9 14:34:40 2026: XCD main fifo: Stopping
+Tue Jun  9 14:34:40 2026: XCD main fifo: do_read error code: Operation canceled
+Tue Jun  9 14:34:40 2026: XCD main fifo: bytes_transferred: 0
+Tue Jun  9 14:34:40 2026: SERVER: destructor for server bound to port 42895
+Tue Jun  9 14:34:40 2026: XCD main fifo: Good unlink of /tmp/xcdmain6560d827-d88a-4506-a330-5b79017ce7c2
+Tue Jun  9 14:34:40 2026: Server exiting with status 0.
+Tue Jun  9 14:34:40 2026: Closing log file.
+Tue Jun  9 14:56:18 2026: Running xcd server. This server was built by gradle.
+Tue Jun  9 14:56:18 2026: Server was asked to start on port: '33227'
+Tue Jun  9 14:56:18 2026: Server is using token UUID: 'e1712a8a-cf26-418e-855b-c6ae23689172'
+Tue Jun  9 14:56:18 2026: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+Tue Jun  9 14:56:18 2026: Attempting to start server on port '33227'
+Tue Jun  9 14:56:18 2026: XCD main fifo: created main fifo '/tmp/xcdmaine1712a8a-cf26-418e-855b-c6ae23689172', fd read = 13
+Tue Jun  9 14:56:18 2026: Running Dispatch Server
+Tue Jun  9 14:56:18 2026: Version 2.2.0
+Tue Jun  9 14:56:20 2026: Dispatch Server: Accepted socket connection from client
+Tue Jun  9 14:56:20 2026: Starting Socket connection
+Tue Jun  9 14:56:20 2026: EXCHANGE_TOKEN received, server token: e1712a8a-cf26-418e-855b-c6ae23689172, passed token: e1712a8a-cf26-418e-855b-c6ae23689172
+Tue Jun  9 14:56:20 2026: DISPATCH_HANDLER: Adding handler from function makeHandler in library libxv_system_diagram
+Tue Jun  9 14:56:20 2026: SESSION_MGR: creating session with session uuid: 'd46e655a-b401-4c4b-9e62-dfece7f1c3b4' and name 'v++_compile_vadd'
+Tue Jun  9 14:56:20 2026: KERNEL_SVC: creating session with uuid: 'd46e655a-b401-4c4b-9e62-dfece7f1c3b4' and name 'v++_compile_vadd'
+Tue Jun  9 14:56:20 2026: GUIDANCE_SMGR: creating guidance session with uuid: 'd46e655a-b401-4c4b-9e62-dfece7f1c3b4' and name 'v++_compile_vadd'
+Tue Jun  9 14:56:20 2026: SYSTEM_DIAGRAM: creating session with uuid: 'd46e655a-b401-4c4b-9e62-dfece7f1c3b4' and name 'v++_compile_vadd'
+Tue Jun  9 14:56:23 2026: Dispatch Server: Accepted socket connection from client
+Tue Jun  9 14:56:23 2026: Starting Socket connection
+Tue Jun  9 14:56:41 2026: SESSION_MGR: closing session for UUID 'd46e655a-b401-4c4b-9e62-dfece7f1c3b4' with name 'v++_compile_vadd'
+Tue Jun  9 14:56:41 2026: KERNEL_SVC: closing session for UUID 'd46e655a-b401-4c4b-9e62-dfece7f1c3b4' with name 'v++_compile_vadd'
+Tue Jun  9 14:56:41 2026: GUIDANCE_SMGR: closing session for UUID 'd46e655a-b401-4c4b-9e62-dfece7f1c3b4' with name 'v++_compile_vadd'
+Tue Jun  9 14:56:41 2026: SYSTEM_DIAGRAM: closing session for UUID 'd46e655a-b401-4c4b-9e62-dfece7f1c3b4' with name 'v++_compile_vadd'
+Tue Jun  9 14:56:41 2026: STOP_SERVER received, server token: e1712a8a-cf26-418e-855b-c6ae23689172, passed token: e1712a8a-cf26-418e-855b-c6ae23689172
+Tue Jun  9 14:56:41 2026: Socket received request to stop server.
+Tue Jun  9 14:56:41 2026: Dispatch Server: do_await_stop
+Tue Jun  9 14:56:41 2026: Dispatch Server: stopping mainFifo_
+Tue Jun  9 14:56:41 2026: XCD main fifo: Stopping
+Tue Jun  9 14:56:41 2026: XCD main fifo: do_read error code: Operation canceled
+Tue Jun  9 14:56:41 2026: XCD main fifo: bytes_transferred: 0
+Tue Jun  9 14:56:41 2026: SERVER: destructor for server bound to port 33227
+Tue Jun  9 14:56:41 2026: XCD main fifo: Good unlink of /tmp/xcdmaine1712a8a-cf26-418e-855b-c6ae23689172
+Tue Jun  9 14:56:41 2026: Server exiting with status 0.
+Tue Jun  9 14:56:41 2026: Closing log file.
+Tue Jun  9 15:13:16 2026: Running xcd server. This server was built by gradle.
+Tue Jun  9 15:13:16 2026: Server was asked to start on port: '38619'
+Tue Jun  9 15:13:16 2026: Server is using token UUID: 'd17f3134-5dd8-480b-9cc0-5fe3ef13ea0d'
+Tue Jun  9 15:13:16 2026: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+Tue Jun  9 15:13:16 2026: Attempting to start server on port '38619'
+Tue Jun  9 15:13:16 2026: XCD main fifo: created main fifo '/tmp/xcdmaind17f3134-5dd8-480b-9cc0-5fe3ef13ea0d', fd read = 13
+Tue Jun  9 15:13:16 2026: Running Dispatch Server
+Tue Jun  9 15:13:16 2026: Version 2.2.0
+Tue Jun  9 15:13:17 2026: Dispatch Server: Accepted socket connection from client
+Tue Jun  9 15:13:17 2026: Starting Socket connection
+Tue Jun  9 15:13:17 2026: EXCHANGE_TOKEN received, server token: d17f3134-5dd8-480b-9cc0-5fe3ef13ea0d, passed token: d17f3134-5dd8-480b-9cc0-5fe3ef13ea0d
+Tue Jun  9 15:13:17 2026: DISPATCH_HANDLER: Adding handler from function makeHandler in library libxv_system_diagram
+Tue Jun  9 15:13:17 2026: SESSION_MGR: creating session with session uuid: '6f0e6b10-acc3-43b5-bf73-9ffbcfe60057' and name 'v++_compile_vadd'
+Tue Jun  9 15:13:17 2026: KERNEL_SVC: creating session with uuid: '6f0e6b10-acc3-43b5-bf73-9ffbcfe60057' and name 'v++_compile_vadd'
+Tue Jun  9 15:13:17 2026: GUIDANCE_SMGR: creating guidance session with uuid: '6f0e6b10-acc3-43b5-bf73-9ffbcfe60057' and name 'v++_compile_vadd'
+Tue Jun  9 15:13:17 2026: SYSTEM_DIAGRAM: creating session with uuid: '6f0e6b10-acc3-43b5-bf73-9ffbcfe60057' and name 'v++_compile_vadd'
+Tue Jun  9 15:13:22 2026: Dispatch Server: Accepted socket connection from client
+Tue Jun  9 15:13:22 2026: Starting Socket connection
+Tue Jun  9 15:13:45 2026: SESSION_MGR: closing session for UUID '6f0e6b10-acc3-43b5-bf73-9ffbcfe60057' with name 'v++_compile_vadd'
+Tue Jun  9 15:13:45 2026: KERNEL_SVC: closing session for UUID '6f0e6b10-acc3-43b5-bf73-9ffbcfe60057' with name 'v++_compile_vadd'
+Tue Jun  9 15:13:45 2026: GUIDANCE_SMGR: closing session for UUID '6f0e6b10-acc3-43b5-bf73-9ffbcfe60057' with name 'v++_compile_vadd'
+Tue Jun  9 15:13:45 2026: SYSTEM_DIAGRAM: closing session for UUID '6f0e6b10-acc3-43b5-bf73-9ffbcfe60057' with name 'v++_compile_vadd'
+Tue Jun  9 15:13:45 2026: STOP_SERVER received, server token: d17f3134-5dd8-480b-9cc0-5fe3ef13ea0d, passed token: d17f3134-5dd8-480b-9cc0-5fe3ef13ea0d
+Tue Jun  9 15:13:45 2026: Socket received request to stop server.
+Tue Jun  9 15:13:45 2026: Dispatch Server: do_await_stop
+Tue Jun  9 15:13:45 2026: Dispatch Server: stopping mainFifo_
+Tue Jun  9 15:13:45 2026: XCD main fifo: Stopping
+Tue Jun  9 15:13:45 2026: XCD main fifo: do_read error code: Operation canceled
+Tue Jun  9 15:13:45 2026: XCD main fifo: bytes_transferred: 0
+Tue Jun  9 15:13:45 2026: SERVER: destructor for server bound to port 38619
+Tue Jun  9 15:13:45 2026: XCD main fifo: Good unlink of /tmp/xcdmaind17f3134-5dd8-480b-9cc0-5fe3ef13ea0d
+Tue Jun  9 15:13:45 2026: Server exiting with status 0.
+Tue Jun  9 15:13:45 2026: Closing log file.
